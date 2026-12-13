@@ -1,0 +1,2346 @@
+<!DOCTYPE html>
+<html lang="es"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMTc3NjcxMzA2NzkzMzY0MDQ1MyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzRlNmJkNjJiMTYxMzAwMzdfbnVlc3RyYV9oaXN0b3JpYS5odG1sLTIyOCJ9LCJleHAiOjE3OTcxOTI5NjQsImlhdCI6MTc5NzE4OTM2NCwiYWxnIjoiUlMyNTYifQ.MMoYPLXU9uZms4SGEiReMvHNDbQeE7x_d5SIRrMamPenZZPTawo4jh758Nrc3WbQKmW295SmofscEwk1bVr0Q7sA0WwBlNH3seHcilhPdI8lajrlxuQfEYBtk7JQAz27dvsybfOeIjm3383i6mBUl0qUyXnp2C5q5O6HPZQ1zUEn1RlM0YIfPEZYXXohhsL3vLCo1NE2DHIV7gkzWgaVEh1XX8ubPiZ8q7OSdT_sKBYuGiQp_USRqyhCXyb08KmWFq08Zu2vIc6hlUG37mYpN0WzDHLG371eUAV1-JhK7ZF-Xnc8NVpXvLttqZEDt1_R_J13cmCKJQ93QRbSLoC3JA","c_4e6bd62b16130037_nuestra_historia.html-228")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3.5-flash-lite","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview","gemini-3.8-flash"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para pollito — Storytime Interactivo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fuentes manuscritas amigables -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&amp;family=Caveat:wght@600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper-bg: #fdfaf2;
+      --paper-line: rgba(148, 179, 206, 0.28);
+      --margin-line: rgba(235, 118, 118, 0.35);
+      --ink-color: #1f2428;
+      --accent-red: #e05263;
+      --accent-gold: #f5b727;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Patrick Hand', cursive, sans-serif;
+      background-color: #e6dfd3;
+      color: var(--ink-color);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+      transition: background-color 0.6s ease;
+    }
+
+    /* Fondo celestial para la escena divina */
+    body.divine-mode {
+      background-color: #f6e3a1;
+    }
+
+    /* Hoja de cuaderno artesanal */
+    .notebook-sheet {
+      position: relative;
+      background-color: var(--paper-bg);
+      background-image:
+        linear-gradient(90deg, transparent 42px, var(--margin-line) 42px, var(--margin-line) 44px, transparent 44px),
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 31px,
+          var(--paper-line) 31px,
+          var(--paper-line) 32px
+        );
+      box-shadow:
+        0 14px 35px rgba(31, 36, 40, 0.16),
+        0 2px 6px rgba(31, 36, 40, 0.08),
+        inset 0 0 45px rgba(214, 198, 169, 0.25);
+      border: 2px solid #d8cfc0;
+      border-radius: 18px;
+      transition: all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Efecto de hoja celestial en el cameo */
+    .notebook-sheet.divine-sheet {
+      background-color: #fff8dc;
+      background-image:
+        radial-gradient(circle at 50% 25%, rgba(255, 223, 107, 0.55), transparent 68%),
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 31px,
+          rgba(232, 185, 62, 0.22) 31px,
+          rgba(232, 185, 62, 0.22) 32px
+        );
+      border-color: #ecc453;
+      box-shadow:
+        0 18px 45px rgba(218, 165, 32, 0.32),
+        inset 0 0 50px rgba(255, 215, 0, 0.25);
+    }
+
+    /* Anillas laterales decorativas en pantallas medianas/grandes */
+    .binder-holes {
+      position: absolute;
+      left: 14px;
+      top: 0;
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      padding: 28px 0;
+      pointer-events: none;
+    }
+
+    .binder-hole {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #dfd7c8;
+      box-shadow: inset 1px 2px 4px rgba(0, 0, 0, 0.25);
+    }
+
+    .hand-title {
+      font-family: 'Caveat', cursive;
+    }
+
+    .hand-sub {
+      font-family: 'Architects Daughter', cursive;
+    }
+
+    /* Botones estilo boceto hecho a mano */
+    .sketch-btn {
+      border: 2.5px solid var(--ink-color);
+      border-radius: 14px 18px 15px 17px / 17px 14px 18px 15px;
+      box-shadow: 3px 3px 0px var(--ink-color);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.2s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .sketch-btn:hover:not(:disabled) {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0px var(--ink-color);
+    }
+
+    .sketch-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px var(--ink-color);
+    }
+
+    .sketch-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      box-shadow: 1px 1px 0px var(--ink-color);
+    }
+
+    /* Bocadillo de diálogo */
+    .speech-bubble {
+      position: relative;
+      background: #ffffff;
+      border: 2.5px solid var(--ink-color);
+      border-radius: 20px 24px 19px 22px / 22px 19px 24px 20px;
+      box-shadow: 4px 4px 0px rgba(31, 36, 40, 0.15);
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 0 12px 14px 12px;
+      border-style: solid;
+      border-color: transparent transparent var(--ink-color) transparent;
+    }
+
+    .speech-bubble::before {
+      content: '';
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      border-width: 0 10px 12px 10px;
+      border-style: solid;
+      border-color: transparent transparent #ffffff transparent;
+    }
+
+    /* Animaciones SVG sutiles */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes pulseHeart {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.16); }
+    }
+
+    @keyframes waveArm {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-14deg); }
+    }
+
+    @keyframes haloSpin {
+      0% { transform: rotate(-3deg) scale(1); }
+      50% { transform: rotate(3deg) scale(1.04); }
+      100% { transform: rotate(-3deg) scale(1); }
+    }
+
+    @keyframes raysPulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.98); }
+      50% { opacity: 0.95; transform: scale(1.03); }
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.99);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .scene-enter {
+      animation: fadeSlideIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .anim-float {
+      animation: floatSlow 2.8s ease-in-out infinite;
+    }
+
+    .anim-heart {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: pulseHeart 1.5s ease-in-out infinite;
+    }
+
+    .anim-wave {
+      transform-origin: 0% 0%;
+      transform-box: fill-box;
+      animation: waveArm 1.4s ease-in-out infinite;
+    }
+
+    .anim-halo {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: haloSpin 2.2s ease-in-out infinite;
+    }
+
+    .anim-rays {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: raysPulse 2.6s ease-in-out infinite;
+    }
+
+    /* Cinta adhesiva decorativa en esquinas */
+    .washi-tape {
+      position: absolute;
+      width: 78px;
+      height: 22px;
+      background: rgba(244, 211, 122, 0.62);
+      border-left: 1px dashed rgba(180, 145, 60, 0.4);
+      border-right: 1px dashed rgba(180, 145, 60, 0.4);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      pointer-events: none;
+    }
+
+    /* Estilos visuales cuando el Modo Edición está activo */
+    .editable-active {
+      outline: 2px dashed rgba(224, 82, 99, 0.65);
+      outline-offset: 4px;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.55);
+      cursor: text;
+      transition: background-color 0.2s ease, outline-color 0.2s ease;
+    }
+
+    .editable-active:focus {
+      outline: 2.5px solid #e05263;
+      background-color: rgba(255, 255, 255, 0.92);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.inset-0{inset:0px}.-top-2\.5{top:-0.625rem}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.left-8{left:2rem}.right-8{right:2rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.ml-1{margin-left:0.25rem}.mt-6{margin-top:1.5rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.inline-block{display:inline-block}.flex{display:flex}.hidden{display:none}.h-2\.5{height:0.625rem}.h-auto{height:auto}.w-full{width:100%}.w-2\.5{width:0.625rem}.w-6{width:1.5rem}.max-w-2xl{max-width:42rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-6{--tw-rotate:-6deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-6{--tw-rotate:6deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.overflow-visible{overflow:visible}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border-2{border-width:2px}.border{border-width:1px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-\[\#1f2428\]{--tw-border-opacity:1;border-color:rgb(31 36 40 / var(--tw-border-opacity, 1))}.border-\[\#1f2428\]\/20{border-color:rgb(31 36 40 / 0.2)}.border-\[\#e05263\]{--tw-border-opacity:1;border-color:rgb(224 82 99 / var(--tw-border-opacity, 1))}.border-amber-900{--tw-border-opacity:1;border-color:rgb(120 53 15 / var(--tw-border-opacity, 1))}.bg-\[\#1f2428\]{--tw-bg-opacity:1;background-color:rgb(31 36 40 / var(--tw-bg-opacity, 1))}.bg-\[\#ffccd5\]{--tw-bg-opacity:1;background-color:rgb(255 204 213 / var(--tw-bg-opacity, 1))}.bg-\[\#ffd86b\]{--tw-bg-opacity:1;background-color:rgb(255 216 107 / var(--tw-bg-opacity, 1))}.bg-amber-100\/80{background-color:rgb(254 243 199 / 0.8)}.bg-amber-50\/95{background-color:rgb(255 251 235 / 0.95)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-\[\#e05263\]{--tw-bg-opacity:1;background-color:rgb(224 82 99 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.pl-12{padding-left:3rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:0.025em}.text-\[\#1f2428\]{--tw-text-opacity:1;color:rgb(31 36 40 / var(--tw-text-opacity, 1))}.text-\[\#1f2428\]\/70{color:rgb(31 36 40 / 0.7)}.text-\[\#1f2428\]\/85{color:rgb(31 36 40 / 0.85)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#1f2428\]\/75{color:rgb(31 36 40 / 0.75)}.text-\[\#1f2428\]\/80{color:rgb(31 36 40 / 0.8)}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:my-3{margin-top:0.75rem;margin-bottom:0.75rem}.sm\:inline{display:inline}.sm\:p-6{padding:1.5rem}.sm\:p-9{padding:2.25rem}.sm\:p-5{padding:1.25rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:py-2{padding-top:0.5rem;padding-bottom:0.5rem}.sm\:pl-16{padding-left:4rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.inset-0{inset:0px}.-top-2\.5{top:-0.625rem}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.left-8{left:2rem}.right-8{right:2rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.ml-1{margin-left:0.25rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.mt-6{margin-top:1.5rem}.mt-4{margin-top:1rem}.inline-block{display:inline-block}.flex{display:flex}.hidden{display:none}.h-2\.5{height:0.625rem}.h-auto{height:auto}.w-2\.5{width:0.625rem}.w-20{width:5rem}.w-6{width:1.5rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-6{--tw-rotate:-6deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-6{--tw-rotate:6deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.overflow-visible{overflow:visible}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-\[\#1f2428\]{--tw-border-opacity:1;border-color:rgb(31 36 40 / var(--tw-border-opacity, 1))}.border-\[\#1f2428\]\/20{border-color:rgb(31 36 40 / 0.2)}.border-\[\#e05263\]{--tw-border-opacity:1;border-color:rgb(224 82 99 / var(--tw-border-opacity, 1))}.border-amber-900{--tw-border-opacity:1;border-color:rgb(120 53 15 / var(--tw-border-opacity, 1))}.bg-\[\#1f2428\]{--tw-bg-opacity:1;background-color:rgb(31 36 40 / var(--tw-bg-opacity, 1))}.bg-\[\#e05263\]{--tw-bg-opacity:1;background-color:rgb(224 82 99 / var(--tw-bg-opacity, 1))}.bg-\[\#ffccd5\]{--tw-bg-opacity:1;background-color:rgb(255 204 213 / var(--tw-bg-opacity, 1))}.bg-\[\#ffd86b\]{--tw-bg-opacity:1;background-color:rgb(255 216 107 / var(--tw-bg-opacity, 1))}.bg-amber-100\/80{background-color:rgb(254 243 199 / 0.8)}.bg-amber-50\/95{background-color:rgb(255 251 235 / 0.95)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-amber-300{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.pl-12{padding-left:3rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:0.025em}.text-\[\#1f2428\]{--tw-text-opacity:1;color:rgb(31 36 40 / var(--tw-text-opacity, 1))}.text-\[\#1f2428\]\/70{color:rgb(31 36 40 / 0.7)}.text-\[\#1f2428\]\/75{color:rgb(31 36 40 / 0.75)}.text-\[\#1f2428\]\/80{color:rgb(31 36 40 / 0.8)}.text-\[\#1f2428\]\/85{color:rgb(31 36 40 / 0.85)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.accent-\[\#e05263\]{accent-color:#e05263}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:my-3{margin-top:0.75rem;margin-bottom:0.75rem}.sm\:inline{display:inline}.sm\:p-6{padding:1.5rem}.sm\:p-9{padding:2.25rem}.sm\:p-5{padding:1.25rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:py-2{padding-top:0.5rem;padding-bottom:0.5rem}.sm\:pl-16{padding-left:4rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}}</style></head>
+<body class="p-3 sm:p-6">
+  <!-- Canvas para confeti dibujado a mano -->
+  <canvas id="confettiCanvas" class="fixed inset-0 pointer-events-none z-50" width="1549" height="629"></canvas>
+
+  <!-- Contenedor principal tipo hoja de cuaderno -->
+  <main id="notebookCard" class="notebook-sheet w-full max-w-2xl mx-auto p-5 sm:p-9 pl-12 sm:pl-16">
+    <!-- Cintas adhesivas decorativas -->
+    <div class="washi-tape -top-2.5 left-8 -rotate-6"></div>
+    <div class="washi-tape -top-2.5 right-8 rotate-6"></div>
+
+    <!-- Perforaciones laterales de libreta -->
+    <div class="binder-holes" aria-hidden="true">
+      <span class="binder-hole"></span>
+      <span class="binder-hole"></span>
+      <span class="binder-hole"></span>
+      <span class="binder-hole"></span>
+      <span class="binder-hole"></span>
+      <span class="binder-hole"></span>
+    </div>
+
+    <!-- Barra superior: indicador de capítulo y control de audio -->
+    <header class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div class="flex items-center gap-2">
+        <span id="chapterBadge" class="inline-block px-3 py-1 text-sm sm:text-base bg-amber-100/80 border-2 border-[#1f2428] rounded-full font-bold">Escena 1 · Portada</span>
+        <!-- Puntos de progreso -->
+        <div id="progressDots" class="flex items-center gap-1.5 ml-1" aria-label="Progreso de la historia"><button type="button" aria-label="Ir a la escena 1" class="h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer w-6 bg-[#e05263]"></button><button type="button" aria-label="Ir a la escena 2" class="h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer w-2.5 bg-white/80 hover:bg-amber-200"></button><button type="button" aria-label="Ir a la escena 3" class="h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer w-2.5 bg-white/80 hover:bg-amber-200"></button><button type="button" aria-label="Ir a la escena 4" class="h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer w-2.5 bg-white/80 hover:bg-amber-200"></button><button type="button" aria-label="Ir a la escena 5" class="h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer w-2.5 bg-white/80 hover:bg-amber-200"></button></div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- Interruptor Modo Edición / Modo Lectura -->
+        <button id="editModeToggleBtn" style="opacity: 0.35; transform: scale(0.88);" type="button" class="sketch-btn px-3 py-1.5 text-sm sm:text-base flex items-center gap-1.5 font-bold bg-white" title="Activar o desactivar edición directa de textos">
+          <span id="editModeIcon">✏️</span>
+          <span id="editModeLabel">Modo Edición</span>
+        </button>
+
+        <!-- Botón de audio/música sintetizada -->
+        <button id="audioToggleBtn" type="button" class="sketch-btn bg-white px-3 py-1.5 text-sm sm:text-base flex items-center gap-1.5" title="Activar o silenciar sonidos y melodía suave">
+          <span id="audioIcon">🔇</span>
+          <span id="audioLabel" class="hidden sm:inline">Sonido: Off</span>
+        </button>
+
+        <!-- Botón para cargar una canción de fondo desde el dispositivo -->
+        <button id="songUploadBtn" type="button" class="sketch-btn bg-white px-3 py-1.5 text-sm sm:text-base flex items-center gap-1.5" title="Elegir o cambiar canción de fondo">
+          <span>🎵</span>
+          <span id="songBtnLabel" class="hidden sm:inline">Canción</span>
+        </button>
+        <input id="songFileInput" type="file" accept="audio/*" class="hidden">
+      </div>
+    </header>
+
+    <!-- Barra discreta de control de canción de fondo -->
+    <div id="songBar" class="mb-4 px-3 py-2 bg-white/85 border-2 border-[#1f2428] rounded-xl flex-wrap items-center justify-between gap-2 text-xs sm:text-sm flex">
+      <div class="flex items-center gap-2 min-w-0">
+        <button id="songPlayPauseBtn" type="button" class="sketch-btn bg-[#ffd86b] px-2.5 py-1 font-bold">⏸</button>
+        <span id="songNameLabel" class="truncate font-bold text-[#1f2428]">Bronxx - GLOSS (Video Oficial) - BRONXX.mp3</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <label for="songVolumeSlider" class="text-[#1f2428]/80 font-bold">Vol:</label>
+        <input id="songVolumeSlider" type="range" min="0" max="1" step="0.05" value="0.5" class="w-20 cursor-pointer accent-[#e05263]">
+        <button id="songClearBtn" type="button" class="sketch-btn bg-white px-2 py-0.5 font-bold" title="Quitar canción y volver a la melodía suave">✕</button>
+      </div>
+    </div>
+    <audio id="backgroundSongAudio" loop="" preload="metadata" src="blob:https://45j1flnrs7gwf95gclvgux1rmld4jge0c33v4s6zczxmn1vmqi-h1039199418.scf.usercontent.goog/aa4af2c5-e976-45ae-b7df-ad0d329b3a8f"></audio>
+
+    <!-- Barra de herramientas de edición (visible solo en Modo Edición) -->
+    <div id="editorToolbar" class="mb-4 p-3 bg-amber-50/95 border-2 border-dashed border-[#e05263] rounded-xl flex flex-wrap items-center justify-between gap-2 hidden">
+      <p class="text-sm sm:text-base text-[#1f2428] font-bold">
+        ✏️ Haz clic sobre cualquier título o párrafo para editarlo. Se guarda solo.
+      </p>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="resetTextsBtn" type="button" class="sketch-btn bg-white px-3 py-1 text-xs sm:text-sm font-bold" title="Volver a los textos originales">
+          ↺ Restaurar textos
+        </button>
+        <button id="exportHtmlBtn" type="button" class="sketch-btn bg-[#ffd86b] px-3 py-1 text-xs sm:text-sm font-bold" title="Descargar archivo HTML con tus textos ya guardados para enviarlo">
+          💾 Descargar HTML listo para enviar
+        </button>
+      </div>
+    </div>
+
+    <!-- Área dinámica de la escena -->
+    <section id="sceneContainer" class="scene-enter">
+          <div class="text-center py-2 sm:py-4">
+            <h1 id="editableTitle" class="hand-title text-4xl sm:text-6xl font-bold text-[#1f2428] tracking-wide px-2 inline-block">
+              Para pollito
+            </h1>
+            <div class="mt-1 mb-4">
+              <p id="editableSubtitle" class="hand-sub text-base sm:text-lg text-[#1f2428]/75 px-2 inline-block">
+                Un pequeño storytime dibujado a mano para ti
+              </p>
+            </div>
+            <div class="my-2">
+              
+        <svg viewBox="0 0 360 220" class="w-full max-w-sm mx-auto h-auto overflow-visible">
+          <!-- Corazón grande dibujado a lápiz rojo/rosa -->
+          <g class="anim-heart">
+            <path d="M180 76 C173 58, 146 58, 146 80 C146 98, 180 116, 180 116 C180 116, 214 98, 214 80 C214 58, 187 58, 180 76 Z" fill="#ffccd5" stroke="#e05263" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M178 80 C172 65, 152 65, 152 81" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"></path>
+          </g>
+
+          <!-- Pequeñas chispas -->
+          <path d="M126 52 L130 58 M134 50 L132 57" stroke="#f5b727" stroke-width="2.5" stroke-linecap="round"></path>
+          <path d="M234 52 L230 58 M226 50 L228 57" stroke="#f5b727" stroke-width="2.5" stroke-linecap="round"></path>
+
+          <!-- Stickman Él saludando -->
+          <g class="anim-float">
+            <circle cx="118" cy="106" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"></circle>
+            <path d="M106 86 Q114 76 120 84 Q127 75 132 86" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="112" cy="103" r="2.3" fill="#1f2428"></circle>
+            <circle cx="125" cy="103" r="2.3" fill="#1f2428"></circle>
+            <path d="M112 113 Q119 120 126 113" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"></path>
+            <path d="M118 128 L118 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+            <!-- Brazo saludando -->
+            <path d="M118 140 L92 118" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" class="anim-wave"></path>
+            <path d="M118 140 L146 152" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+            <path d="M118 172 L104 204 M118 172 L132 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+          </g>
+
+          <!-- Stickman Ella -->
+          <g class="anim-float" style="animation-delay: 0.4s;">
+            <path d="M220 105 Q216 132 222 145 M264 105 Q268 132 262 145" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"></path>
+            <circle cx="242" cy="106" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"></circle>
+            <path d="M222 98 Q234 86 245 94 Q254 87 262 98" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"></path>
+            <circle cx="235" cy="104" r="2.3" fill="#1f2428"></circle>
+            <circle cx="248" cy="104" r="2.3" fill="#1f2428"></circle>
+            <path d="M236 114 Q242 119 248 114" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"></path>
+            <path d="M242 128 L242 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+            <path d="M242 140 L214 152" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+            <path d="M242 140 L264 156" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+            <path d="M242 172 L228 204 M242 172 L256 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"></path>
+          </g>
+
+          <!-- Línea de suelo -->
+          <path d="M65 206 Q180 202 295 206" fill="none" stroke="#1f2428" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"></path>
+        </svg>
+      
+            </div>
+            <div class="mt-3">
+              <p id="editableText" class="text-base sm:text-lg text-[#1f2428]/80 px-3 py-1 inline-block">
+                Mi mejor y mas linda coincidencia💚
+              </p>
+            </div>
+          </div>
+        </section>
+
+    <!-- Controles de navegación inferiores -->
+    <footer id="navFooter" class="mt-6 pt-3 border-t-2 border-dashed border-[#1f2428]/20 flex items-center justify-between gap-3">
+      <button id="prevBtn" type="button" class="sketch-btn bg-white px-4 py-2.5 text-base sm:text-lg font-bold flex items-center gap-1.5" disabled="">
+        <span>←</span>
+        <span>Anterior</span>
+      </button>
+
+      <span id="pageCounter" class="text-sm sm:text-base text-[#1f2428]/70 font-bold">1 / 5</span>
+
+      <button id="nextBtn" type="button" class="sketch-btn bg-[#ffd86b] px-5 py-2.5 text-base sm:text-lg font-bold flex items-center gap-1.5">
+        <span id="nextBtnText">Empezar historia</span>
+        <span>→</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- Notificación flotante tipo toast (sin alert/confirm) -->
+  <div id="toastBanner" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#1f2428] text-white px-4 py-2.5 rounded-full shadow-lg text-sm sm:text-base font-bold pointer-events-none transition-opacity duration-300 z-50 flex items-center gap-2 opacity-0">
+    <span id="toastText">🎵 Canción cargada</span>
+  </div>
+
+  <!-- Confirmación inline discreta para restaurar textos -->
+  <div id="resetConfirmModal" class="fixed inset-0 bg-black/40 hidden items-center justify-center p-4 z-40">
+    <div class="notebook-sheet w-full max-w-md p-6 pl-12">
+      <h3 class="hand-title text-3xl font-bold mb-2">¿Restaurar textos originales?</h3>
+      <p class="text-base text-[#1f2428]/85 mb-4">
+        Se borrarán tus ediciones personalizadas y volverán los textos iniciales del storytime.
+      </p>
+      <div class="flex justify-end gap-2">
+        <button id="cancelResetBtn" type="button" class="sketch-btn bg-white px-4 py-1.5 text-base">
+          Cancelar
+        </button>
+        <button id="confirmResetBtn" type="button" class="sketch-btn bg-[#ffccd5] px-4 py-1.5 text-base font-bold">
+          Sí, restaurar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. MOTOR DE AUDIO SINTETIZADO (Web Audio API — Sin archivos externos)
+    // =========================================================================
+    class StoryAudioEngine {
+      constructor() {
+        this.ctx = null;
+        this.enabled = false;
+        this.musicInterval = null;
+        this.noteIndex = 0;
+        // Progresión cálida estilo caja de música (Do mayor / La menor / Fa / Sol)
+        this.melody = [
+          523.25, 659.25, 783.99, 659.25, // C5 E5 G5 E5
+          440.00, 523.25, 659.25, 523.25, // A4 C5 E5 C5
+          349.23, 440.00, 523.25, 440.00, // F4 A4 C5 A4
+          392.00, 493.88, 587.33, 493.88  // G4 B4 D5 B4
+        ];
+      }
+
+      init() {
+        if (!this.ctx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          this.ctx = new AudioContext();
+        }
+        if (this.ctx.state === 'suspended') {
+          this.ctx.resume();
+        }
+      }
+
+      toggle() {
+        this.enabled = !this.enabled;
+        if (this.enabled) {
+          this.init();
+          this.playChime();
+          this.startAmbientMusic();
+        } else {
+          this.stopAmbientMusic();
+        }
+        return this.enabled;
+      }
+
+      // Sonido suave de pasar página (ruido filtrado breve)
+      playPageFlip() {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const duration = 0.16;
+          const bufferSize = this.ctx.sampleRate * duration;
+          const buffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+          const data = buffer.getChannelData(0);
+          for (let i = 0; i < bufferSize; i++) {
+            data[i] = (Math.random() * 2 - 1) * Math.sin((i / bufferSize) * Math.PI);
+          }
+
+          const noise = this.ctx.createBufferSource();
+          noise.buffer = buffer;
+
+          const filter = this.ctx.createBiquadFilter();
+          filter.type = 'bandpass';
+          filter.frequency.setValueAtTime(900, this.ctx.currentTime);
+          filter.frequency.exponentialRampToValueAtTime(2200, this.ctx.currentTime + duration);
+
+          const gain = this.ctx.createGain();
+          gain.gain.setValueAtTime(0.08, this.ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + duration);
+
+          noise.connect(filter);
+          filter.connect(gain);
+          gain.connect(this.ctx.destination);
+          noise.start();
+        } catch (e) {
+          // Ignorar errores si el navegador bloquea el contexto
+        }
+      }
+
+      // Campanita cálida para momentos especiales
+      playChime(isDivine = false) {
+        if (!this.enabled) return;
+        try {
+          this.init();
+          const notes = isDivine ? [523.25, 659.25, 783.99, 1046.50] : [587.33, 880.00];
+          notes.forEach((freq, idx) => {
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = isDivine ? 'triangle' : 'sine';
+            const startTime = this.ctx.currentTime + idx * 0.09;
+            osc.frequency.setValueAtTime(freq, startTime);
+
+            gain.gain.setValueAtTime(0.001, startTime);
+            gain.gain.exponentialRampToValueAtTime(0.08, startTime + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0008, startTime + 0.65);
+
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(startTime);
+            osc.stop(startTime + 0.68);
+          });
+        } catch (e) {}
+      }
+
+      startAmbientMusic() {
+        this.stopAmbientMusic();
+        this.musicInterval = setInterval(() => {
+          if (!this.enabled || !this.ctx) return;
+          try {
+            const freq = this.melody[this.noteIndex % this.melody.length];
+            this.noteIndex++;
+
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = 'sine';
+            const now = this.ctx.currentTime;
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0005, now);
+            gain.gain.exponentialRampToValueAtTime(0.025, now + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.0005, now + 0.75);
+
+            osc.connect(gain);
+            gain.connect(this.ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.78);
+          } catch (e) {}
+        }, 680);
+      }
+
+      stopAmbientMusic() {
+        if (this.musicInterval) {
+          clearInterval(this.musicInterval);
+          this.musicInterval = null;
+        }
+      }
+    }
+
+    const audioEngine = new StoryAudioEngine();
+
+    // =========================================================================
+    // 2. ILUSTRACIONES SVG STICKMAN A TINTA (Expresivas y dibujadas a mano)
+    // =========================================================================
+    const illustrations = {
+      // Escena 1 / Portada: Stickman saludando con corazón dibujado a mano
+      cover: `
+        <svg viewBox="0 0 360 220" class="w-full max-w-sm mx-auto h-auto overflow-visible">
+          <!-- Corazón grande dibujado a lápiz rojo/rosa -->
+          <g class="anim-heart">
+            <path d="M180 76 C173 58, 146 58, 146 80 C146 98, 180 116, 180 116 C180 116, 214 98, 214 80 C214 58, 187 58, 180 76 Z"
+                  fill="#ffccd5" stroke="#e05263" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M178 80 C172 65, 152 65, 152 81" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Pequeñas chispas -->
+          <path d="M126 52 L130 58 M134 50 L132 57" stroke="#f5b727" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M234 52 L230 58 M226 50 L228 57" stroke="#f5b727" stroke-width="2.5" stroke-linecap="round"/>
+
+          <!-- Stickman Él saludando -->
+          <g class="anim-float">
+            <circle cx="118" cy="106" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M106 86 Q114 76 120 84 Q127 75 132 86" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="112" cy="103" r="2.3" fill="#1f2428"/>
+            <circle cx="125" cy="103" r="2.3" fill="#1f2428"/>
+            <path d="M112 113 Q119 120 126 113" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M118 128 L118 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazo saludando -->
+            <path d="M118 140 L92 118" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" class="anim-wave"/>
+            <path d="M118 140 L146 152" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M118 172 L104 204 M118 172 L132 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Stickman Ella -->
+          <g class="anim-float" style="animation-delay: 0.4s;">
+            <path d="M220 105 Q216 132 222 145 M264 105 Q268 132 262 145" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="242" cy="106" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M222 98 Q234 86 245 94 Q254 87 262 98" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="235" cy="104" r="2.3" fill="#1f2428"/>
+            <circle cx="248" cy="104" r="2.3" fill="#1f2428"/>
+            <path d="M236 114 Q242 119 248 114" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M242 128 L242 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M242 140 L214 152" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M242 140 L264 156" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M242 172 L228 204 M242 172 L256 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Línea de suelo -->
+          <path d="M65 206 Q180 202 295 206" fill="none" stroke="#1f2428" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+        </svg>
+      `,
+
+      // Escena 1: Mirando el celular con foto de ella súper seria
+      scene1: `
+        <svg viewBox="0 0 380 230" class="w-full max-w-md mx-auto h-auto overflow-visible">
+          <!-- Stickman Él pensando y mirando el teléfono -->
+          <g class="anim-float">
+            <!-- Cabeza -->
+            <circle cx="105" cy="88" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M92 69 Q102 58 109 67 Q117 59 121 70" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Ceja levantada de curiosidad -->
+            <path d="M97 80 L105 82" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M111 78 Q116 75 120 79" fill="none" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="101" cy="86" r="2.2" fill="#1f2428"/>
+            <circle cx="115" cy="86" r="2.2" fill="#1f2428"/>
+            <!-- Boca pensativa -->
+            <path d="M104 97 Q110 95 115 98" fill="none" stroke="#1f2428" stroke-width="2.4" stroke-linecap="round"/>
+
+            <!-- Cuerpo -->
+            <path d="M105 110 L105 162" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazo sosteniendo el celular -->
+            <path d="M105 125 L145 128" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazo en la barbilla pensando -->
+            <path d="M105 125 L86 112 L96 102" fill="none" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Piernas -->
+            <path d="M105 162 L90 202 M105 162 L120 202" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Teléfono en mano -->
+          <rect x="145" y="106" width="22" height="36" rx="4" fill="#e2e8f0" stroke="#1f2428" stroke-width="2.6" transform="rotate(-8 145 106)"/>
+
+          <!-- Signos de interrogación flotando -->
+          <text x="128" y="54" font-family="Caveat, cursive" font-size="28" font-weight="bold" fill="#e05263" class="anim-float">?</text>
+          <text x="146" y="42" font-family="Caveat, cursive" font-size="22" font-weight="bold" fill="#1f2428" class="anim-float" style="animation-delay:0.3s">?</text>
+
+          <!-- Zoom de la pantalla del teléfono (Foto de ella súper seria) -->
+          <g>
+            <!-- Líneas de proyección desde el celular -->
+            <path d="M167 110 L215 42" stroke="#1f2428" stroke-width="1.8" stroke-dasharray="5 5"/>
+            <path d="M167 136 L215 186" stroke="#1f2428" stroke-width="1.8" stroke-dasharray="5 5"/>
+
+            <!-- Marco de foto en pantalla -->
+            <rect x="215" y="42" width="126" height="144" rx="14" fill="#ffffff" stroke="#1f2428" stroke-width="3"/>
+            <rect x="225" y="54" width="106" height="106" rx="8" fill="#f1f5f9" stroke="#1f2428" stroke-width="2"/>
+
+            <!-- Retrato stickman de Ella con cara MUY seria -->
+            <path d="M254 102 Q250 132 256 146 M302 102 Q306 132 300 146" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="278" cy="102" r="24" fill="#ffffff" stroke="#1f2428" stroke-width="3"/>
+            <path d="M256 93 Q270 80 282 89 Q291 81 300 93" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Cejas rectas/serias -->
+            <path d="M266 96 L275 98" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M290 96 L281 98" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="271" cy="102" r="2.3" fill="#1f2428"/>
+            <circle cx="285" cy="102" r="2.3" fill="#1f2428"/>
+            <!-- Boca totalmente recta (seria) -->
+            <path d="M270 114 L286 114" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Hombros -->
+            <path d="M254 158 Q278 134 302 158" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+
+            <!-- Etiqueta debajo de la foto -->
+            <text x="278" y="177" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="15" fill="#1f2428">Foto #47 (Igual de seria)</text>
+          </g>
+
+          <path d="M55 204 Q190 201 335 204" fill="none" stroke="#1f2428" stroke-width="2" stroke-dasharray="6 4"/>
+        </svg>
+      `,
+
+      // Escena 2: El encuentro en persona
+      scene2: `
+        <svg viewBox="0 0 360 225" class="w-full max-w-sm mx-auto h-auto overflow-visible">
+          <!-- Destellos de conversación en el centro -->
+          <g class="anim-float">
+            <rect x="148" y="34" width="64" height="32" rx="12" fill="#fff8dc" stroke="#1f2428" stroke-width="2.4"/>
+            <text x="180" y="55" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" font-weight="bold" fill="#1f2428">¡Hola!</text>
+          </g>
+
+          <!-- Stickman Él saludando con curiosidad -->
+          <g class="anim-float">
+            <circle cx="115" cy="96" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M102 77 Q112 66 119 75 Q127 67 131 78" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="110" cy="93" r="2.3" fill="#1f2428"/>
+            <circle cx="123" cy="93" r="2.3" fill="#1f2428"/>
+            <path d="M110 104 Q117 110 124 104" fill="none" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Cuerpo -->
+            <path d="M115 118 L115 166" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazo saludando animado -->
+            <path d="M115 130 L146 112" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" class="anim-wave"/>
+            <path d="M115 130 L94 150" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Piernas -->
+            <path d="M115 166 L101 204 M115 166 L129 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Stickman Ella saludando un poco tímida -->
+          <g class="anim-float" style="animation-delay: 0.35s;">
+            <path d="M223 96 Q219 124 225 138 M267 96 Q271 124 265 138" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="245" cy="96" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M225 88 Q237 76 248 84 Q257 77 265 88" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="238" cy="94" r="2.3" fill="#1f2428"/>
+            <circle cx="251" cy="94" r="2.3" fill="#1f2428"/>
+            <!-- Media sonrisa tímida -->
+            <path d="M239 105 Q245 108 250 104" fill="none" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Cuerpo -->
+            <path d="M245 118 L245 166" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazos -->
+            <path d="M245 130 L218 118" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M245 130 L264 150" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Piernas -->
+            <path d="M245 166 L232 204 M245 166 L258 204" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <path d="M60 206 Q180 203 300 206" fill="none" stroke="#1f2428" stroke-width="2" stroke-dasharray="6 4"/>
+        </svg>
+      `,
+
+      // Escena 3: El "clic" en la parada del autobús
+      scene3: `
+        <svg viewBox="0 0 380 235" class="w-full max-w-md mx-auto h-auto overflow-visible">
+          <!-- Poste de parada de autobús a la derecha -->
+          <g>
+            <line x1="334" y1="42" x2="334" y2="208" stroke="#1f2428" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="312" y="34" width="44" height="32" rx="6" fill="#93c5fd" stroke="#1f2428" stroke-width="2.6"/>
+            <text x="334" y="55" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="15" font-weight="bold" fill="#1f2428">BUS</text>
+          </g>
+
+          <!-- Brillo cálido detrás de Ella -->
+          <circle cx="258" cy="128" r="64" fill="#fde68a" opacity="0.55" class="anim-rays"/>
+
+          <!-- Destello de "¡CLIC!" en el aire -->
+          <g class="anim-heart">
+            <path d="M174 52 L178 40 L184 50 L196 46 L188 56 L196 66 L184 62 L178 72 L174 60 L162 64 L170 55 L162 46 Z"
+                  fill="#ffd86b" stroke="#1f2428" stroke-width="2"/>
+            <text x="180" y="34" text-anchor="middle" font-family="Caveat, cursive" font-size="24" font-weight="bold" fill="#e05263">¡CLIC!</text>
+          </g>
+
+          <!-- Stickman Él con ojos de flechazo / corazones -->
+          <g class="anim-float">
+            <circle cx="106" cy="100" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M93 81 Q103 70 110 79 Q118 71 122 82" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Ojos de corazón -->
+            <path d="M99 95 C97 92, 93 92, 93 96 C93 99, 99 102, 99 102 C99 102, 105 99, 105 96 C105 92, 101 92, 99 95 Z" fill="#e05263"/>
+            <path d="M115 95 C113 92, 109 92, 109 96 C109 99, 115 102, 115 102 C115 102, 121 99, 121 96 C121 92, 117 92, 115 95 Z" fill="#e05263"/>
+            <!-- Sonrisa embobada -->
+            <path d="M101 110 Q108 117 115 110" fill="none" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Cuerpo -->
+            <path d="M106 122 L106 170" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Brazos -->
+            <path d="M106 136 L86 154 M106 136 L128 150" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Piernas -->
+            <path d="M106 170 L92 208 M106 170 L120 208" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Corazoncitos volando hacia ella -->
+          <path d="M152 96 C149 91, 142 91, 142 97 C142 102, 152 108, 152 108 C152 108, 162 102, 162 97 C162 91, 155 91, 152 96 Z" fill="#e05263" class="anim-heart"/>
+          <path d="M196 86 C194 82, 189 82, 189 87 C189 91, 196 95, 196 95 C196 95, 203 91, 203 87 C203 82, 198 82, 196 86 Z" fill="#e05263" class="anim-heart" style="animation-delay:0.4s"/>
+
+          <!-- Stickman Ella en la parada con su misma carita seria de siempre -->
+          <g>
+            <path d="M236 100 Q232 128 238 142 M280 100 Q284 128 278 142" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="258" cy="100" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M238 92 Q250 80 261 88 Q270 81 278 92" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- Cejas y boca seria -->
+            <path d="M247 95 L254 96 M269 95 L262 96" stroke="#1f2428" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="251" cy="100" r="2.2" fill="#1f2428"/>
+            <circle cx="265" cy="100" r="2.2" fill="#1f2428"/>
+            <path d="M251 111 L265 111" stroke="#1f2428" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Cuerpo -->
+            <path d="M258 122 L258 170" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M258 136 L240 156 M258 136 L276 156" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M258 170 L245 208 M258 170 L271 208" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <path d="M55 210 Q190 206 345 210" fill="none" stroke="#1f2428" stroke-width="2.2" stroke-dasharray="6 4"/>
+        </svg>
+      `,
+
+      // Escena 4: Nosotros / mensajes y cariño
+      scene4: `
+        <svg viewBox="0 0 360 225" class="w-full max-w-sm mx-auto h-auto overflow-visible">
+          <!-- Burbujas de mensajes flotando arriba -->
+          <g class="anim-float">
+            <rect x="86" y="28" width="68" height="28" rx="12" fill="#e0f2fe" stroke="#1f2428" stroke-width="2.2"/>
+            <text x="120" y="47" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="15" font-weight="bold" fill="#1f2428">💬 Jeje ❤️</text>
+          </g>
+          <g class="anim-float" style="animation-delay:0.45s">
+            <rect x="206" y="34" width="72" height="28" rx="12" fill="#ffccd5" stroke="#1f2428" stroke-width="2.2"/>
+            <text x="242" y="53" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="15" font-weight="bold" fill="#1f2428">✨ Qué lindo</text>
+          </g>
+
+          <!-- Corazón central -->
+          <g class="anim-heart">
+            <path d="M180 54 C175 44, 162 44, 162 55 C162 65, 180 75, 180 75 C180 75, 198 65, 198 55 C198 44, 185 44, 180 54 Z"
+                  fill="#e05263" stroke="#1f2428" stroke-width="2"/>
+          </g>
+
+          <!-- Pareja junta tomada de la mano -->
+          <g class="anim-float">
+            <!-- Él -->
+            <circle cx="144" cy="102" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M131 83 Q141 72 148 81 Q156 73 160 84" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="138" cy="99" r="2.3" fill="#1f2428"/>
+            <circle cx="151" cy="99" r="2.3" fill="#1f2428"/>
+            <path d="M138 109 Q145 116 152 109" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M144 124 L144 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M144 138 L122 156" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M144 172 L130 208 M144 172 L156 208" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+
+            <!-- Ella -->
+            <path d="M194 102 Q190 130 196 144 M238 102 Q242 130 236 144" fill="none" stroke="#1f2428" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="216" cy="102" r="22" fill="#ffffff" stroke="#1f2428" stroke-width="3.2"/>
+            <path d="M196 94 Q208 82 219 90 Q228 83 236 94" fill="none" stroke="#1f2428" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="209" cy="99" r="2.3" fill="#1f2428"/>
+            <circle cx="222" cy="99" r="2.3" fill="#1f2428"/>
+            <path d="M209 109 Q216 116 223 109" fill="none" stroke="#1f2428" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M216 124 L216 172" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M216 138 L238 156" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M216 172 L204 208 M216 172 L230 208" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round"/>
+
+            <!-- Manos unidas en el centro -->
+            <path d="M144 138 L180 152 L216 138" fill="none" stroke="#1f2428" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="180" cy="152" r="4" fill="#e05263"/>
+          </g>
+
+          <path d="M75 210 Q180 206 285 210" fill="none" stroke="#1f2428" stroke-width="2.2" stroke-dasharray="6 4"/>
+        </svg>
+      `
+    };
+
+    // =========================================================================
+    // 3. DATOS DE LAS 5 ESCENAS DEL STORYTIME (Con persistencia y exportación)
+    // =========================================================================
+    const STORAGE_KEY = 'nuestra_historia_storytime_v2';
+
+    const defaultStoryData = [
+      {
+        id: 'scene1',
+        badge: 'Escena 1 · Portada',
+        isCover: true,
+        isDivine: false,
+        title: 'Para pollito',
+        subtitle: 'Un pequeño storytime dibujado a mano para ti',
+        text: 'Mi mejor y mas linda coincidencia💚',
+        nextLabel: 'Empezar historia',
+        svgKey: 'cover'
+      },
+      {
+        id: 'scene2',
+        badge: 'Escena 2 · El inicio',
+        isCover: false,
+        isDivine: false,
+        title: 'La curiosidad y tus fotos serias',
+        text: 'Al principio, cuando te veía en fotos a través de la novia de mi primo, siempre salías súper seria... y yo pensaba: «¿cómo será tratar con alguien con esa mirada tan seria?» Hasta que coincidimos en persona y poco a poco esa curiosidad se convirtió en ganas de saber más de ti.',
+        nextLabel: 'Siguiente',
+        svgKey: 'scene1'
+      },
+      {
+        id: 'scene3',
+        badge: 'Escena 3 · El momento',
+        isCover: false,
+        isDivine: false,
+        title: 'El «clic» en la parada del autobús',
+        text: 'Y entonces pasó en la parada del autobús... Tenías esa misma cara seria de siempre, pero de repente hice «clic» en segundos. Ahí me di cuenta de que me gustabas de verdad.',
+        nextLabel: 'Siguiente',
+        svgKey: 'scene3'
+      },
+      {
+        id: 'scene4',
+        badge: 'Escena 4 · Nosotros',
+        isCover: false,
+        isDivine: false,
+        title: 'Mensajes, sonrisas y cariño',
+        text: 'Desde ese momento empezaron los mensajes, las risas y las ganas de compartir cada día juntos, hasta llegar a lo bonito que tenemos hoy.',
+        nextLabel: '¿Fin...?',
+        svgKey: 'scene4'
+      },
+      {
+        id: 'scene5',
+        badge: '✨ Escena 5 · Corte divino ✨',
+        isCover: false,
+        isDivine: true,
+        title: 'Un mensaje desde arriba...',
+        text: '«Hola... soy yo. Tú sabes quién soy. Esto fue obra y gracia a mí. Ustedes no saben lo que tuve que hacer para unirlos... pero se me dio bien. Y bueno, esto es todo. Espero que sean felices cual lombrices.»',
+        nextLabel: 'Volver al inicio',
+        svgKey: 'scene5'
+      }
+    ];
+
+    /* INJECTED_USER_SCENES_START */
+    const bakedStoryData = [
+  {
+    "id": "scene1",
+    "badge": "Escena 1 · Portada",
+    "isCover": true,
+    "isDivine": false,
+    "title": "Para pollito",
+    "subtitle": "Un pequeño storytime dibujado a mano para ti",
+    "text": "Mi mejor y mas linda coincidencia💚",
+    "nextLabel": "Empezar historia",
+    "svgKey": "cover"
+  },
+  {
+    "id": "scene2",
+    "badge": "Escena 2 · El inicio",
+    "isCover": false,
+    "isDivine": false,
+    "title": "La curiosidad y tus fotos serias",
+    "text": "Al principio, cuando te veía en fotos a través de los estados de Bárbara, siempre salías súper seria... y yo pensaba: «¿cómo puede estar siempre con cara de culo?» Hasta que coincidimos en persona y poco a poco esa curiosidad se convirtió en ganas de saber más de ti.",
+    "nextLabel": "Siguiente",
+    "svgKey": "scene1"
+  },
+  {
+    "id": "scene3",
+    "badge": "Escena 3 · El momento",
+    "isCover": false,
+    "isDivine": false,
+    "title": "El «clic» en la parada del autobús",
+    "text": "Y entonces pasó en la parada del autobús... Tenías esa misma cara seria de siempre, pero de repente hice «clic» en segundos. Desde ese momento fuiste mi clic",
+    "nextLabel": "Siguiente",
+    "svgKey": "scene3"
+  },
+  {
+    "id": "scene4",
+    "badge": "Escena 4 · Nosotros",
+    "isCover": false,
+    "isDivine": false,
+    "title": "Mensajes, sonrisas y cariño",
+    "text": "Desde ese momento empezaron los mensajes, las risas y las ganas de compartir cada día juntos, hasta llegar a lo bonito que tenemos hoy. Con nuestros 35 años de casados",
+    "nextLabel": "¿Fin...?",
+    "svgKey": "scene4"
+  },
+  {
+    "id": "scene5",
+    "badge": "✨ Escena 5 · Corte divino ✨",
+    "isCover": false,
+    "isDivine": true,
+    "title": "Un mensaje desde arriba...",
+    "text": "«Hola... soy yo. Tú sabes quién soy. Esto fue obra y gracia a mí. Ustedes no saben lo que tuve que hacer para unirlos... pero se me dio bien. Y bueno, esto es todo. Espero que sean felices cual lombrices.»\n\nAtt: El chivuo",
+    "nextLabel": "Volver al inicio",
+    "svgKey": "scene5"
+  }
+];
+    /* INJECTED_USER_SCENES_END */
+
+    function loadStoryData() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length === defaultStoryData.length) {
+            return parsed;
+          }
+        }
+      } catch (e) {}
+
+      if (Array.isArray(bakedStoryData) && bakedStoryData.length === defaultStoryData.length) {
+        return JSON.parse(JSON.stringify(bakedStoryData));
+      }
+      return JSON.parse(JSON.stringify(defaultStoryData));
+    }
+
+    let scenes = loadStoryData();
+    let currentIndex = 0;
+    let isEditMode = false;
+
+    function saveStoryData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(scenes));
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 4. CONFETI DE CORAZONES Y ESTRELLAS DIBUJADOS A MANO
+    // =========================================================================
+    const confettiCanvas = document.getElementById('confettiCanvas');
+    const ctx = confettiCanvas.getContext('2d');
+    let particles = [];
+    let confettiAnimId = null;
+
+    function resizeCanvas() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function launchHandDrawnConfetti() {
+      audioEngine.playChime(true);
+      const colors = ['#e05263', '#f5b727', '#ff8fa3', '#60a5fa', '#34d399'];
+      for (let i = 0; i < 55; i++) {
+        particles.push({
+          x: Math.random() * confettiCanvas.width,
+          y: -20 - Math.random() * 140,
+          size: 10 + Math.random() * 10,
+          speedY: 2.2 + Math.random() * 3.2,
+          speedX: (Math.random() - 0.5) * 2.4,
+          rotation: Math.random() * Math.PI * 2,
+          rotSpeed: (Math.random() - 0.5) * 0.08,
+          type: Math.random() > 0.45 ? 'heart' : 'star',
+          color: colors[Math.floor(Math.random() * colors.length)]
+        });
+      }
+      if (!confettiAnimId) {
+        animateConfetti();
+      }
+    }
+
+    function drawHandHeart(x, y, size, color, rot) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rot);
+      ctx.fillStyle = color;
+      ctx.strokeStyle = '#1f2428';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      const s = size * 0.5;
+      ctx.moveTo(0, s * 0.4);
+      ctx.bezierCurveTo(-s, -s * 0.6, -s * 1.6, s * 0.4, 0, s * 1.4);
+      ctx.bezierCurveTo(s * 1.6, s * 0.4, s, -s * 0.6, 0, s * 0.4);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawHandStar(x, y, size, color, rot) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rot);
+      ctx.fillStyle = color;
+      ctx.strokeStyle = '#1f2428';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      const spikes = 5;
+      const outerRadius = size * 0.65;
+      const innerRadius = size * 0.3;
+      for (let i = 0; i < spikes * 2; i++) {
+        const r = i % 2 === 0 ? outerRadius : innerRadius;
+        const angle = (i * Math.PI) / spikes;
+        const px = Math.cos(angle) * r;
+        const py = Math.sin(angle) * r;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function animateConfetti() {
+      ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      particles.forEach((p) => {
+        p.y += p.speedY;
+        p.x += p.speedX + Math.sin(p.y * 0.03) * 0.6;
+        p.rotation += p.rotSpeed;
+
+        if (p.type === 'heart') {
+          drawHandHeart(p.x, p.y, p.size, p.color, p.rotation);
+        } else {
+          drawHandStar(p.x, p.y, p.size, p.color, p.rotation);
+        }
+      });
+
+      particles = particles.filter((p) => p.y < confettiCanvas.height + 40);
+
+      if (particles.length > 0) {
+        confettiAnimId = requestAnimationFrame(animateConfetti);
+      } else {
+        confettiAnimId = null;
+      }
+    }
+
+    // =========================================================================
+    // 5. RENDERIZADO DE ESCENAS, EDICIÓN DIRECTA Y NAVEGACIÓN
+    // =========================================================================
+    const notebookCard = document.getElementById('notebookCard');
+    const sceneContainer = document.getElementById('sceneContainer');
+    const chapterBadge = document.getElementById('chapterBadge');
+    const progressDots = document.getElementById('progressDots');
+    const pageCounter = document.getElementById('pageCounter');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const nextBtnText = document.getElementById('nextBtnText');
+    const editModeToggleBtn = document.getElementById('editModeToggleBtn');
+    const editModeIcon = document.getElementById('editModeIcon');
+    const editModeLabel = document.getElementById('editModeLabel');
+    const editorToolbar = document.getElementById('editorToolbar');
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById('toastBanner');
+      const textEl = document.getElementById('toastText');
+      textEl.textContent = msg;
+      banner.classList.remove('opacity-0');
+      banner.classList.add('opacity-100');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.remove('opacity-100');
+        banner.classList.add('opacity-0');
+      }, 2200);
+    }
+
+    function renderProgressDots() {
+      progressDots.innerHTML = '';
+      scenes.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', `Ir a la escena ${idx + 1}`);
+        const isActive = idx === currentIndex;
+        dot.className = `h-2.5 rounded-full border border-[#1f2428] transition-all cursor-pointer ${
+          isActive ? 'w-6 bg-[#e05263]' : 'w-2.5 bg-white/80 hover:bg-amber-200'
+        }`;
+        dot.addEventListener('click', () => goToScene(idx));
+        progressDots.appendChild(dot);
+      });
+    }
+
+    function bindEditableField(element, fieldName) {
+      if (!element) return;
+      if (isEditMode) {
+        element.setAttribute('contenteditable', 'true');
+        element.setAttribute('spellcheck', 'true');
+        element.classList.add('editable-active');
+        element.addEventListener('input', () => {
+          scenes[currentIndex][fieldName] = element.innerText.trim();
+          if (currentIndex === 0 && fieldName === 'title') {
+            document.title = `${scenes[0].title || 'Nuestra Historia'} — Storytime Interactivo`;
+          }
+          saveStoryData();
+        });
+        element.addEventListener('blur', () => {
+          saveStoryData();
+          showToast('✓ Cambio guardado');
+        });
+      } else {
+        element.removeAttribute('contenteditable');
+        element.classList.remove('editable-active');
+      }
+    }
+
+    function renderScene() {
+      const scene = scenes[currentIndex];
+      document.title = `${scenes[0].title || 'Nuestra Historia'} — Storytime Interactivo`;
+
+      if (scene.isDivine) {
+        document.body.classList.add('divine-mode');
+        notebookCard.classList.add('divine-sheet');
+        chapterBadge.className =
+          'inline-block px-3 py-1 text-sm sm:text-base bg-amber-300 border-2 border-[#1f2428] rounded-full font-bold shadow-sm';
+      } else {
+        document.body.classList.remove('divine-mode');
+        notebookCard.classList.remove('divine-sheet');
+        chapterBadge.className =
+          'inline-block px-3 py-1 text-sm sm:text-base bg-amber-100/80 border-2 border-[#1f2428] rounded-full font-bold';
+      }
+
+      chapterBadge.textContent = scene.badge;
+      pageCounter.textContent = `${currentIndex + 1} / ${scenes.length}`;
+      prevBtn.disabled = currentIndex === 0;
+      nextBtnText.textContent = scene.nextLabel;
+
+      sceneContainer.classList.remove('scene-enter');
+      void sceneContainer.offsetWidth;
+      sceneContainer.classList.add('scene-enter');
+
+      const svgMarkup = illustrations[scene.svgKey] || illustrations.cover;
+
+      if (scene.isCover) {
+        sceneContainer.innerHTML = `
+          <div class="text-center py-2 sm:py-4">
+            <h1 id="editableTitle" class="hand-title text-4xl sm:text-6xl font-bold text-[#1f2428] tracking-wide px-2 inline-block">
+              ${escapeHtml(scene.title)}
+            </h1>
+            <div class="mt-1 mb-4">
+              <p id="editableSubtitle" class="hand-sub text-base sm:text-lg text-[#1f2428]/75 px-2 inline-block">
+                ${escapeHtml(scene.subtitle || '')}
+              </p>
+            </div>
+            <div class="my-2">
+              ${svgMarkup}
+            </div>
+            <div class="mt-3">
+              <p id="editableText" class="text-base sm:text-lg text-[#1f2428]/80 px-3 py-1 inline-block">
+                ${escapeHtml(scene.text)}
+              </p>
+            </div>
+          </div>
+        `;
+        bindEditableField(document.getElementById('editableTitle'), 'title');
+        bindEditableField(document.getElementById('editableSubtitle'), 'subtitle');
+        bindEditableField(document.getElementById('editableText'), 'text');
+      } else {
+        sceneContainer.innerHTML = `
+          <div class="py-1 sm:py-2">
+            <div class="text-center mb-2">
+              <h2 id="editableTitle" class="hand-title text-3xl sm:text-4xl font-bold px-3 py-0.5 inline-block ${
+                scene.isDivine ? 'text-amber-900' : 'text-[#1f2428]'
+              }">
+                ${escapeHtml(scene.title)}
+              </h2>
+            </div>
+
+            <div class="my-2 sm:my-3">
+              ${svgMarkup}
+            </div>
+
+            <div class="speech-bubble p-4 sm:p-5 mt-3 ${
+              scene.isDivine ? 'bg-amber-50 border-amber-900' : 'bg-white'
+            }">
+              <p id="editableText" class="text-lg sm:text-2xl leading-relaxed text-center text-[#1f2428] px-2 py-1">
+                ${escapeHtml(scene.text)}
+              </p>
+            </div>
+
+            ${
+              scene.isDivine
+                ? `<div class="mt-4 flex justify-center">
+                    <button
+                      id="celebrateBtn"
+                      type="button"
+                      class="sketch-btn bg-[#ffccd5] px-5 py-2.5 text-base sm:text-lg font-bold flex items-center gap-2"
+                    >
+                      <span>🎉</span>
+                      <span>Lanzar corazones y estrellas</span>
+                    </button>
+                  </div>`
+                : ''
+            }
+          </div>
+        `;
+        bindEditableField(document.getElementById('editableTitle'), 'title');
+        bindEditableField(document.getElementById('editableText'), 'text');
+
+        if (scene.isDivine) {
+          const celebrateBtn = document.getElementById('celebrateBtn');
+          if (celebrateBtn) {
+            celebrateBtn.addEventListener('click', launchHandDrawnConfetti);
+          }
+        }
+      }
+
+      renderProgressDots();
+    }
+
+    function goToScene(index) {
+      if (index < 0 || index >= scenes.length) return;
+      currentIndex = index;
+      const targetScene = scenes[currentIndex];
+
+      if (targetScene.isDivine) {
+        audioEngine.playChime(true);
+      } else {
+        audioEngine.playPageFlip();
+      }
+
+      renderScene();
+
+      if (targetScene.isDivine && !isEditMode) {
+        setTimeout(launchHandDrawnConfetti, 280);
+      }
+    }
+
+    prevBtn.addEventListener('click', () => {
+      if (currentIndex > 0) {
+        goToScene(currentIndex - 1);
+      }
+    });
+
+    nextBtn.addEventListener('click', () => {
+      if (currentIndex < scenes.length - 1) {
+        goToScene(currentIndex + 1);
+      } else {
+        goToScene(0);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement && document.activeElement.isContentEditable) return;
+      if (!resetConfirmModal.classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextBtn.click();
+      if (e.key === 'ArrowLeft') prevBtn.click();
+    });
+
+    let touchStartX = 0;
+    notebookCard.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    notebookCard.addEventListener('touchend', (e) => {
+      if (isEditMode) return;
+      const touchEndX = e.changedTouches[0].screenX;
+      const diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > 55) {
+        if (diff > 0 && currentIndex < scenes.length - 1) {
+          goToScene(currentIndex + 1);
+        } else if (diff < 0 && currentIndex > 0) {
+          goToScene(currentIndex - 1);
+        }
+      }
+    }, { passive: true });
+
+    // =========================================================================
+    // 6. CONTROL DE MODO EDICIÓN, EXPORTACIÓN HTML Y AUDIO
+    // =========================================================================
+    editModeToggleBtn.addEventListener('click', () => {
+      isEditMode = !isEditMode;
+      if (isEditMode) {
+        editModeIcon.textContent = '👁️';
+        editModeLabel.textContent = 'Modo Lectura';
+        editModeToggleBtn.classList.add('bg-[#ffccd5]');
+        editModeToggleBtn.classList.remove('bg-white');
+        editorToolbar.classList.remove('hidden');
+      } else {
+        editModeIcon.textContent = '✏️';
+        editModeLabel.textContent = 'Modo Edición';
+        editModeToggleBtn.classList.remove('bg-[#ffccd5]');
+        editModeToggleBtn.classList.add('bg-white');
+        editorToolbar.classList.add('hidden');
+        saveStoryData();
+      }
+      renderScene();
+    });
+
+    const resetTextsBtn = document.getElementById('resetTextsBtn');
+    const resetConfirmModal = document.getElementById('resetConfirmModal');
+    const cancelResetBtn = document.getElementById('cancelResetBtn');
+    const confirmResetBtn = document.getElementById('confirmResetBtn');
+
+    resetTextsBtn.addEventListener('click', () => {
+      resetConfirmModal.classList.remove('hidden');
+      resetConfirmModal.classList.add('flex');
+    });
+
+    cancelResetBtn.addEventListener('click', () => {
+      resetConfirmModal.classList.add('hidden');
+      resetConfirmModal.classList.remove('flex');
+    });
+
+    confirmResetBtn.addEventListener('click', () => {
+      localStorage.removeItem(STORAGE_KEY);
+      scenes = JSON.parse(JSON.stringify(defaultStoryData));
+      resetConfirmModal.classList.add('hidden');
+      resetConfirmModal.classList.remove('flex');
+      renderScene();
+      showToast('↺ Textos originales restaurados');
+    });
+
+    const exportHtmlBtn = document.getElementById('exportHtmlBtn');
+    exportHtmlBtn.addEventListener('click', () => {
+      saveStoryData();
+      const wasEditing = isEditMode;
+      if (wasEditing) {
+        isEditMode = false;
+        editorToolbar.classList.add('hidden');
+        editModeIcon.textContent = '✏️';
+        editModeLabel.textContent = 'Modo Edición';
+        editModeToggleBtn.classList.remove('bg-[#ffccd5]');
+        editModeToggleBtn.classList.add('bg-white');
+        renderScene();
+      }
+
+      let fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const serializedScenes = JSON.stringify(scenes, null, 2);
+      fullHtml = fullHtml.replace(
+        /\/\* INJECTED_USER_SCENES_START \*\/[\s\S]*?\/\* INJECTED_USER_SCENES_END \*\//,
+        `/* INJECTED_USER_SCENES_START */\n    const bakedStoryData = ${serializedScenes};\n    /* INJECTED_USER_SCENES_END */`
+      );
+
+      fullHtml = fullHtml.replace(
+        'id="editModeToggleBtn"',
+        'id="editModeToggleBtn" style="opacity: 0.35; transform: scale(0.88);"'
+      );
+
+      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'nuestra_historia_lista.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      if (wasEditing) {
+        isEditMode = true;
+        editorToolbar.classList.remove('hidden');
+        editModeIcon.textContent = '👁️';
+        editModeLabel.textContent = 'Modo Lectura';
+        editModeToggleBtn.classList.add('bg-[#ffccd5]');
+        editModeToggleBtn.classList.remove('bg-white');
+        renderScene();
+      }
+
+      showToast('💾 ¡Archivo descargado listo para enviar!');
+    });
+
+    const audioToggleBtn = document.getElementById('audioToggleBtn');
+    const audioIcon = document.getElementById('audioIcon');
+    const audioLabel = document.getElementById('audioLabel');
+
+    audioToggleBtn.addEventListener('click', () => {
+      const isOn = audioEngine.toggle();
+      audioIcon.textContent = isOn ? '🔊' : '🔇';
+      audioLabel.textContent = isOn ? 'Sonido: On' : 'Sonido: Off';
+      audioToggleBtn.classList.toggle('bg-amber-100', isOn);
+      audioToggleBtn.classList.toggle('bg-white', !isOn);
+    });
+
+    // Reproductor de canción de fondo opcional (no afecta nada si no se usa)
+    const songUploadBtn = document.getElementById('songUploadBtn');
+    const songFileInput = document.getElementById('songFileInput');
+    const songBar = document.getElementById('songBar');
+    const songPlayPauseBtn = document.getElementById('songPlayPauseBtn');
+    const songNameLabel = document.getElementById('songNameLabel');
+    const songVolumeSlider = document.getElementById('songVolumeSlider');
+    const songClearBtn = document.getElementById('songClearBtn');
+    const backgroundSongAudio = document.getElementById('backgroundSongAudio');
+    let currentSongObjectUrl = null;
+
+    songVolumeSlider.addEventListener('input', () => {
+      backgroundSongAudio.volume = parseFloat(songVolumeSlider.value);
+    });
+
+    songUploadBtn.addEventListener('click', () => {
+      songFileInput.click();
+    });
+
+    songFileInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      try {
+        if (currentSongObjectUrl) {
+          URL.revokeObjectURL(currentSongObjectUrl);
+        }
+        currentSongObjectUrl = URL.createObjectURL(file);
+        backgroundSongAudio.src = currentSongObjectUrl;
+        backgroundSongAudio.volume = parseFloat(songVolumeSlider.value);
+        songNameLabel.textContent = file.name;
+        songBar.classList.remove('hidden');
+        songBar.classList.add('flex');
+
+        // Si estaba sonando la melodía sintetizada, la pausamos para evitar choque
+        if (audioEngine.enabled) {
+          audioEngine.toggle();
+          audioIcon.textContent = '🔇';
+          audioLabel.textContent = 'Sonido: Off';
+          audioToggleBtn.classList.remove('bg-amber-100');
+          audioToggleBtn.classList.add('bg-white');
+        }
+
+        backgroundSongAudio.play().then(() => {
+          songPlayPauseBtn.textContent = '⏸';
+        }).catch(() => {
+          songPlayPauseBtn.textContent = '▶';
+        });
+        showToast('🎵 Canción cargada');
+      } catch (err) {
+        showToast('No se pudo cargar el audio');
+      }
+      songFileInput.value = '';
+    });
+
+    songPlayPauseBtn.addEventListener('click', () => {
+      if (!backgroundSongAudio.src) return;
+      if (backgroundSongAudio.paused) {
+        backgroundSongAudio.play().then(() => {
+          songPlayPauseBtn.textContent = '⏸';
+        }).catch(() => {});
+      } else {
+        backgroundSongAudio.pause();
+        songPlayPauseBtn.textContent = '▶';
+      }
+    });
+
+    songClearBtn.addEventListener('click', () => {
+      backgroundSongAudio.pause();
+      backgroundSongAudio.removeAttribute('src');
+      if (currentSongObjectUrl) {
+        URL.revokeObjectURL(currentSongObjectUrl);
+        currentSongObjectUrl = null;
+      }
+      songNameLabel.textContent = 'Sin canción cargada';
+      songPlayPauseBtn.textContent = '▶';
+      songBar.classList.add('hidden');
+      songBar.classList.remove('flex');
+      showToast('Canción quitada');
+    });
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    // Inicializar primera vista
+    renderScene();
+  </script>
+
+</body></html>
